@@ -1,4 +1,7 @@
 # Kinetic Accordion Gallery
+> **Live Demo:** View Kinetic Accordion Gallery: (https://kinetic-accordion-gallery-ub1h-8rfklzbhr-individual-95d8.vercel.app)
+>
+> Built as a clean interactive gallery showcase with expanding columns on hover and smooth motion transitions. Feel free to explore the live preview, inspect the code, or adapt any part of it for your own UI experiments.
 
 A high-performance, responsive accordion gallery component for Next.js 15, React 19, and Tailwind CSS v4. Built with vanilla JS layout calculations and native CSS transitions to deliver 60 FPS interactions across mobile, tablet, and desktop viewports without third-party animation libraries.
 
